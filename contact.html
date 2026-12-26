@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Puneetha Kumara S</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="PK Logo" width="36" height="36" />
+        <span>Puneetha Kumara S</span>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="weeks.html">Weekly Log</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h2 class="section-title">Contact</h2>
+    <div class="card" style="max-width: 600px;">
+      <p style="margin-bottom: 0.75rem;">
+        PES Institute of Technology and Management (PESITM), NH 206, Sagar Road, Shivamogga, Karnataka.
+      </p>
+      <form onsubmit="event.preventDefault(); alert('Message submitted (static demo form).');">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your full name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="btn" style="margin-top: 1rem;">Send Message</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Puneetha Kumara S (4PM25CS406) &bull; Dept. of CSE, PESITM, Shivamogga &bull; BCS504L
+  </footer>
+</body>
+</html>
